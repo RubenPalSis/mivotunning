@@ -1,6 +1,6 @@
 // Genera una versión ESTÁTICA de la tienda para GitHub Pages (vista previa sin Firebase).
 //
-//   PAGES_BASE=/tiendaCoches SITE_ORIGIN=https://usuario.github.io node scripts/build-static.js
+//   PAGES_BASE=/mivotunning SITE_ORIGIN=https://usuario.github.io node scripts/build-static.js
 //   node scripts/build-static.js --serve      (genera y sirve en http://localhost:8000/…)
 //
 // - Catálogo desde demo/ (generado con `node scripts/wallapop-import.js demo`).
@@ -15,7 +15,7 @@ import { execFileSync } from 'node:child_process';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, '_site');
 const SERVE = process.argv.includes('--serve');
-const BASE = (process.env.PAGES_BASE ?? (SERVE ? '/tiendaCoches' : '')).replace(/\/$/, '');
+const BASE = (process.env.PAGES_BASE ?? (SERVE ? '/mivotunning' : '')).replace(/\/$/, '');
 const ORIGIN = (process.env.SITE_ORIGIN ?? 'http://localhost:8000').replace(/\/$/, '');
 const SITE = ORIGIN + BASE;
 
