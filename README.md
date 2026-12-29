@@ -1,6 +1,6 @@
 # MiVoTunning · Comercio electrónico de accesorios de automóvil
 
-**[Visitar tienda en producción](https://mivotunning.com/)** · **[Vista previa estática](https://rubenpalsis.github.io/tiendaCoches/)**
+**[Visitar tienda en producción](https://mivotunning.com/)** · **[Vista previa estática](https://rubenpalsis.github.io/mivotunning/)**
 
 Proyecto de comercio electrónico con catálogo, carrito, pagos, pedidos y administración. La aplicación principal se sirve mediante infraestructura de Cloudflare y la vista previa de GitHub Pages permite revisar la interfaz sin operaciones reales.
 
@@ -29,8 +29,8 @@ Versión estática para enseñar y revisar la tienda: catálogo real, búsqueda,
 y textos legales. **Los pagos, pedidos y el panel están desactivados únicamente en esta vista previa**. La tienda real está en mivotunning.com.
 
 - Se publica sola con cada push a `main` (`.github/workflows/pages.yml`) en
-  `https://rubenpalsis.github.io/tiendaCoches/`.
-- Probar en local: `node scripts/build-static.js --serve` → <http://localhost:8000/tiendaCoches/>
+  `https://rubenpalsis.github.io/mivotunning/`.
+- Probar en local: `node scripts/build-static.js --serve` → <http://localhost:8000/mivotunning/>
 - Datos: `demo/` (productos, categorías, ajustes y fotos). Para actualizar el catálogo desde Wallapop:
 
 ```bash
